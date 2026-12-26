@@ -6,6 +6,7 @@
 <meta name="theme-color" content="#0E1830">
 <meta name="mobile-web-app-capable" content="yes">
 <title>Trabant</title>
+<meta name="claude:search" content="Ein Handyspiel im Stil von Tiny Wings: Ein Komet rutscht über eine endlose Kette aus Planeten-Hügeln. Halten macht ihn schwer, loslassen vor der Kuppe lässt ihn abheben. Die Reise führt von Merkur bis zur Hintergrundstrahlung und weiter durch Sternhaufen, Nebel und Galaxien. Druckgrafik-Look mit körnigen Farbflächen.">
 <style>
   :root { color-scheme: dark; }
   * { margin:0; padding:0; box-sizing:border-box; }
@@ -20,7 +21,7 @@
     -webkit-touch-callout:none;
     transition: background 600ms ease;
   }
-  #wrap { height:100dvh; width:100vw; display:flex; align-items:center; justify-content:center; }
+  #wrap { height:100dvh; width:100vw; padding:env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left); display:flex; align-items:center; justify-content:center; }
   canvas { display:block; touch-action:none; }
 </style>
 </head>
